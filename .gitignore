@@ -1,0 +1,22 @@
+# Generated intermediate CSV exports
+*.csv
+
+# Python & checkpoint caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Power BI & Excel temporary lock/cache files
+*.pbi.cache
+*.pbix.bak
+~$*
+
+# Local upload helper & OS temp files
+UPLOAD_ALL_TO_GITHUB.bat
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
